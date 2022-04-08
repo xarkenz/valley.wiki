@@ -5,7 +5,6 @@
 * Object Oriented Programing
 * Exceptions and Errors
 ## Language Reference
-* Overview
 * Types
 * Keywords
 * Operators 
