@@ -1,4 +1,3 @@
-# Valley Documentation
 An introduction and documentation for the Valley programing language. (Updated 4/8/2022)
 
 ## An Introduction
