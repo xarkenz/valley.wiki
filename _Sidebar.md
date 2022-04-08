@@ -4,3 +4,12 @@
 * Type Systems
 * Object Oriented Programing
 * Exceptions and Errors
+## Language Reference
+* Overview
+* Types
+* Keywords
+* Operators 
+* Statements
+* Special Characters
+* Compiler Messages
+
