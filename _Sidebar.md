@@ -4,7 +4,7 @@
 * Type Systems
 * Object Oriented Programing
 * Exceptions and Errors
-## Language Reference
+## [Language Reference](https://github.com/xarkenz/valley/wiki/Language-Reference---Overview)
 * Types
 * Keywords
 * Operators 
